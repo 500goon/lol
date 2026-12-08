@@ -7,32 +7,6 @@
 
 
 
--- ============================================================
--- Admin Panel - Merged Build v9
--- Changes from v8:
---   - Fling fixed: vertex fling now applies continuous angular
---     velocity on target root + local unanchored parts, uses
---     BodyAngularVelocity with huge torque, and re-applies every
---     heartbeat for the full duration. Does not touch local anims.
---   - Animations preserved: fling no longer modifies local humanoid
---     state, no HipHeight / AutoRotate / CFrame writes on local char.
---   - No FOV Limit: FOV circle now hidden entirely when NoFovLimit on.
---   - Removed Tool Unstick toggle + logic.
---   - Rage Bot: removed Fire Rate slider; hardcoded 2.5s interval.
---   - Auto Grab Gun: now brings the GunDrop part (the exact part
---     Gun Drop ESP highlights) to the local root, via CFrame/PivotTo,
---     retried every 0.1s while enabled.
---   - CFrame Speed: keybind default "C", keybind is toggleable via
---     new "Use Keybind" toggle; if off, keybind ignored.
---   - Rage Bot enable now forces CFrame Desync to "Safe Mode" settings
---     and turns it ON; disabling Rage Bot turns CFrame Desync OFF.
---   - CFrame Desync modes reduced to: "Underground" and "Custom".
---     Underground mode desyncs 40 studs under.
---   - Auto Farm: new "Safe Mode" toggle. When on, character is
---     desynced 12 studs under, and coin TouchInterest is fired
---     after character is under the coin.
--- ============================================================
-
 local repo = "https://raw.githubusercontent.com/cloudsense-pub/UELinoriaLib/main/"
 local Library = loadstring(game:HttpGet(repo .. "Library.lua"))()
 local ThemeManager = loadstring(game:HttpGet(repo .. "addons/ThemeManager.lua"))()
@@ -1531,6 +1505,7 @@ SaveManager:SetFolder("MyScriptHub/specific-game")
 SaveManager:BuildConfigSection(Tabs["UI Settings"])
 ThemeManager:ApplyToTab(Tabs["UI Settings"])
 SaveManager:LoadAutoloadConfig()
+
 
 
 
