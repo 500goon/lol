@@ -2,7 +2,7 @@
 
 
 
--- in beta expect bugs and it isnt even released some nigga just forcing me to upload this shit bro 
+-- in beta expect bugs 
 
 
 
